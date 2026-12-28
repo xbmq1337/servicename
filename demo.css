@@ -1,0 +1,38 @@
+.demo-inline-note,
+.demo-legal-note {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.demo-inline-note {
+  margin: 8px 0 16px;
+}
+.demo-legal-note {
+  margin: 18px 0 24px;
+  padding: 13px 15px;
+  border: 1px solid rgba(69, 125, 210, .18);
+  border-radius: 14px;
+  background: rgba(235, 243, 255, .68);
+}
+.demo-legal-note strong { color: #315d9c; }
+.demo-footer-note {
+  padding: 0 0 13px;
+  color: #8491a4;
+  font-size: 10px;
+  text-align: center;
+}
+.cookie-settings-link {
+  margin-top: 12px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #5d6e85;
+  font: inherit;
+  font-size: 12px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.form-message.info {
+  display: block;
+  color: #3568ae;
+}
